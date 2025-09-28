@@ -1,0 +1,14 @@
+streamlit
+pandas
+numpy
+yfinance
+SQLAlchemy
+pydantic
+plotly
+requests
+python-dotenv
+scikit-learn
+tqdm
+beautifulsoup4
+selenium
+lxml
